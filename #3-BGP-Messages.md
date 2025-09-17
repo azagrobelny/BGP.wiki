@@ -4,8 +4,7 @@ Wiadomości BGP
 3. Notification message
 4. Keepalive message
 
-**Open**
-
+### Open
 Gdy zostanie nawiązane połączenie TCP natychmiast jest obie strony przyszłej sesji BGP wysyłają Open message. Wiadomość Open zawiera informacje na temat konfiguracji i możliwości routera wysyłającego wiadomość Open. Gdy router BGP wynegocjuje parametry sesji, wysyła w odpowiedzi wiadomość keepalive i zaczyna wysyłać kopie tablicy BGP.
 
 W wiadomości Open znajdziemy:
@@ -15,8 +14,7 @@ W wiadomości Open znajdziemy:
 * Identifier –  identyfikator routera nadającego wiadomość Open. Jest to adres IP. Identyfikator jest taki sam dla wszystkich sesji BGP na routerze.
 * Par len – a właściwie parameter length. Jest to pole opcjonalne. Wykorzystywane jest do negocjacji autentykacji i innych możliwości związanych z multiprotocol.
 
-**Update message**
-
+### Update message
 Wiadomość Update router wysyła gdy nastąpi zmiana w tablicy BGP.
 Update message zawiera:
 
@@ -24,4 +22,8 @@ Update message zawiera:
 * Withdrawn routes – pole zawiera wszystkie prefiksy, które już nie są osiągalne, a zostały wcześniej ogłoszone.
 * Path attributes – pole zawiera atrybuty prefiksu tj.: Origin, AS path, Next hop, MED, Local preference i inne.
 * NLRI – Network Layer Reachability Information – jest to lista prefiksów.
+
+
+### Notification message
+Wiadomość Notification jest wysyłana gdy powstanie błąd lub nieprawidłowe działanie. Po wysłaniu wiadomości Notification, połączenie TCP jest zrywane.
 
