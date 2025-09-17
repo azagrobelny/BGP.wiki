@@ -20,12 +20,13 @@
 
 
 ### WEIGHT
+Parametr stosowany lokalnie przez router (najczęściej w sieciach Cisco), który określa priorytet trasy. Wyższa wartość wagi oznacza **wyższy **priorytet dla danej ścieżki.
 
 ### LOCAL_PREFERENCE 
-
+Określa, którą trasą najlepiej opuścić lokalny system autonomiczny (AS), aby dotrzeć do celu. **Wyższa **wartość Local-Preference oznacza większą preferencję dla danej trasy
 
 ### AS_PATH
-Jest to atrybut standardowy i obowiązkowy, którego kod wynosi 2, atrybut ten opisuje ciąg autonomicznych systemów (AS), będących ścieżką do docelowej sieci IP;
+Lista numerów systemów autonomicznych (AS), przez które przebiega trasa do danego prefiksu. Routery wykorzystują ten atrybut do zapobiegania pętlom routingu, wybierając trasę z najkrótszą (**najmniejszą **liczbą AS) ścieżką
 
 ### ORIGIN
 (Pochodzenie) – jest to atrybut standardowy i obowiązkowy, którego kod wynosi 1, atrybut ten określa źródło ścieżki i może przyjąć jedną z następujących wartości:
@@ -34,4 +35,6 @@ Jest to atrybut standardowy i obowiązkowy, którego kod wynosi 2, atrybut ten o
 – niepełny (incomplete), czyli wykrycie trasy BGP nastąpiło przez redystrybucję lub routery statyczne;
 
 ### MED
+Wartość metryki, która jest używana, gdy AS ma wiele punktów wyjścia do innego AS. Router preferuje trasę z **niższą **wartością MED
+
 
