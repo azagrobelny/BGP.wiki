@@ -19,4 +19,19 @@
 12. Najniższy adres IP sąsiada – jeśli router ID jest taki sam.
 
 
+### WEIGHT
+
+### LOCAL_PREFERENCE 
+
+### AS_PATH
+
+### AS_PATH
+
 ### ORIGIN
+(Pochodzenie) – jest to atrybut standardowy i obowiązkowy, którego kod wynosi 1, atrybut ten określa źródło ścieżki i może przyjąć jedną z następujących wartości:
+– IGP, czyli pochodzący z wewnątrz danego autonomicznego systemu (AS),
+– EGP, czyli otrzymany z EGP (protokołu bramy zewnętrznej),
+– niepełny (incomplete), czyli wykrycie trasy BGP nastąpiło przez redystrybucję lub routery statyczne;
+
+### MED
+
