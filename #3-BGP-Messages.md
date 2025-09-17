@@ -27,4 +27,7 @@ Update message zawiera:
 Wiadomość Notification jest wysyłana gdy powstanie błąd lub nieprawidłowe działanie. Po wysłaniu wiadomości Notification, połączenie TCP jest zrywane.
 
 ### Keepalive message
-Wiadomość Keepalive jest wysyłana w innym stanie sesji niż Idle w celu podtrzymania licznika hold time.
+Służy do utrzymywania aktywnej sesji BGP między dwoma sąsiadującymi routerami. Nie zawiera żadnych informacji o trasach — jej jedynym celem jest potwierdzenie, że druga strona nadal działa i połączenie jest aktywne
+Domyślne wartości timerów w BGP (np. Cisco IOS):
+* Hold Time: 180 sekund
+* Keepalive Interval: 60 sekund
