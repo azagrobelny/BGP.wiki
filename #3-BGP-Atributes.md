@@ -23,9 +23,9 @@
 
 ### LOCAL_PREFERENCE 
 
-### AS_PATH
 
 ### AS_PATH
+Jest to atrybut standardowy i obowiązkowy, którego kod wynosi 2, atrybut ten opisuje ciąg autonomicznych systemów (AS), będących ścieżką do docelowej sieci IP;
 
 ### ORIGIN
 (Pochodzenie) – jest to atrybut standardowy i obowiązkowy, którego kod wynosi 1, atrybut ten określa źródło ścieżki i może przyjąć jedną z następujących wartości:
