@@ -1,6 +1,8 @@
 <img width="592" height="333" alt="obraz" src="https://github.com/user-attachments/assets/c93d96ed-f3c8-4dac-8637-6de4ed8e3743" />
 
 Stany sąsiectwa:
+***
+
 1. Idle
 2. Connect
 3. Active
