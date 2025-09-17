@@ -4,9 +4,8 @@
 2. obowiązkowe i opcjonalne, przy czym część ze standardowych atrybutów jest obowiązkowa i musi być podana w opisie trasy (ścieżki), natomiast wszystkie atrybuty niestandardowe są opcjonalne,
 3. przechodnie i nieprzechodnie, przy czym atrybut przechodni jest przekazywany do innych routerów – wszystkie atrybuty standardowe są przechodnie, natomiast atrybuty opcjonalne mogą być przechodnie (w takim przypadku router przekazuje atrybut do innych routerów sąsiednich, nawet jeżeli interpretacja protokołu BGP tego routera nie implementuje takiego atrybutu) lub nieprzechodnie (w takim przypadku router może zignorować taki atrybut).
 
-Kolejność wyboru najlepszej trasy BGP w Cisco
 
-Kolejność wyboru najlepszej trasy BGP w Cisco
+### Kolejność wyboru najlepszej trasy BGP w Cisco
 1. Najwyższy WEIGHT – lokalny dla routera Cisco, nie propagowany dalej.
 2. Najwyższy LOCAL_PREFERENCE – propagowany w obrębie AS.
 3. Trasa ogłoszona lokalnie – przez network lub redistribute.
