@@ -23,7 +23,8 @@ Update message zawiera:
 * Path attributes – pole zawiera atrybuty prefiksu tj.: Origin, AS path, Next hop, MED, Local preference i inne.
 * NLRI – Network Layer Reachability Information – jest to lista prefiksów.
 
-
 ### Notification message
 Wiadomość Notification jest wysyłana gdy powstanie błąd lub nieprawidłowe działanie. Po wysłaniu wiadomości Notification, połączenie TCP jest zrywane.
 
+### Keepalive message
+Wiadomość Keepalive jest wysyłana w innym stanie sesji niż Idle w celu podtrzymania licznika hold time.
