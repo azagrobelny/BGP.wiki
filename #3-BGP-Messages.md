@@ -5,7 +5,7 @@ Wiadomości BGP
 4. Keepalive message
 
 ### Open
-Gdy zostanie nawiązane połączenie TCP natychmiast jest obie strony przyszłej sesji BGP wysyłają Open message. Wiadomość Open zawiera informacje na temat konfiguracji i możliwości routera wysyłającego wiadomość Open. Gdy router BGP wynegocjuje parametry sesji, wysyła w odpowiedzi wiadomość keepalive i zaczyna wysyłać kopie tablicy BGP.
+Gdy zostanie nawiązane połączenie TCP natychmiast obie strony przyszłej sesji BGP wysyłają Open message. Wiadomość Open zawiera informacje na temat konfiguracji i możliwości routera wysyłającego wiadomość Open. Gdy router BGP wynegocjuje parametry sesji, wysyła w odpowiedzi wiadomość keepalive i zaczyna wysyłać kopie tablicy BGP.
 
 W wiadomości Open znajdziemy:
 * Version – wersja protokołu BGP, obecnie jest to wersja nr 4.
