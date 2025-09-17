@@ -15,3 +15,13 @@ W wiadomości Open znajdziemy:
 * Identifier –  identyfikator routera nadającego wiadomość Open. Jest to adres IP. Identyfikator jest taki sam dla wszystkich sesji BGP na routerze.
 * Par len – a właściwie parameter length. Jest to pole opcjonalne. Wykorzystywane jest do negocjacji autentykacji i innych możliwości związanych z multiprotocol.
 
+**Update message**
+
+Wiadomość Update router wysyła gdy nastąpi zmiana w tablicy BGP.
+Update message zawiera:
+
+* UR length – unfeasile length, określa wielkość pola withdrawn routes.
+* Withdrawn routes – pole zawiera wszystkie prefiksy, które już nie są osiągalne, a zostały wcześniej ogłoszone.
+* Path attributes – pole zawiera atrybuty prefiksu tj.: Origin, AS path, Next hop, MED, Local preference i inne.
+* NLRI – Network Layer Reachability Information – jest to lista prefiksów.
+
