@@ -4,7 +4,8 @@
 2. obowiązkowe i opcjonalne, przy czym część ze standardowych atrybutów jest obowiązkowa i musi być podana w opisie trasy (ścieżki), natomiast wszystkie atrybuty niestandardowe są opcjonalne,
 3. przechodnie i nieprzechodnie, przy czym atrybut przechodni jest przekazywany do innych routerów – wszystkie atrybuty standardowe są przechodnie, natomiast atrybuty opcjonalne mogą być przechodnie (w takim przypadku router przekazuje atrybut do innych routerów sąsiednich, nawet jeżeli interpretacja protokołu BGP tego routera nie implementuje takiego atrybutu) lub nieprzechodnie (w takim przypadku router może zignorować taki atrybut).
 
-<img width="421" height="699" alt="obraz" src="https://github.com/user-attachments/assets/7c63d70a-6e85-43c8-8168-bb46531e43ae" />
+<img width="492" height="805" alt="obraz" src="https://github.com/user-attachments/assets/97eef241-77a4-47b4-9ce0-5535ff43f461" />
+
 
 
 ### WEIGHT
