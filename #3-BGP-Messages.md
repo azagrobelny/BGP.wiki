@@ -1,0 +1,16 @@
+Wiadomości BGP
+1. Open
+2. Update message
+3. Notification message
+4. Keepalive message
+
+**Open**
+Gdy zostanie nawiązane połączenie TCP natychmiast jest obie strony przyszłej sesji BGP wysyłają Open message. Wiadomość Open zawiera informacje na temat konfiguracji i możliwości routera wysyłającego wiadomość Open. Gdy router BGP wynegocjuje parametry sesji, wysyła w odpowiedzi wiadomość keepalive i zaczyna wysyłać kopie tablicy BGP.
+
+W wiadomości Open znajdziemy:
+* Version – wersja protokołu BGP, obecnie jest to wersja nr 4.
+* My AS – Numer AS routera wysyłającego wiadomość Open
+* Hold time – maksymalna liczba sekund kiedy sesja może być w stanie Idle zanim zostanie zerwana z powodu timeout. Wybierany jest najmniejszy czas. Minimalna wartość Hold time to 3 sekundy. Wartość 0 oznacza, że sesja nigdy się nie zakończy.
+* - Identifier –  identyfikator routera nadającego wiadomość Open. Jest to adres IP. Identyfikator jest taki sam dla wszystkich sesji BGP na routerze.
+* Par len – a właściwie parameter length. Jest to pole opcjonalne. Wykorzystywane jest do negocjacji autentykacji i innych możliwości związanych z multiprotocol.
+
