@@ -1,1 +1,1 @@
-Welcome to the BGP wiki!
+<img width="286" height="279" alt="obraz" src="https://github.com/user-attachments/assets/e811d99e-ef8b-4538-b449-c96696c9bd14" />
