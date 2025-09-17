@@ -8,10 +8,10 @@
 5. OpenConfirm
 6. Established
 
-### IDLE
+### Idle
 Jest to pierwszy stan. W stanie Idle BGP odrzuca wszystkie przychodzące połączenia BGP. Oczekuje na “Start Event”. Start Event to np.: reset ustanowionej sesji lub dodanie nowej sesji. Kiedy nastąpi “Start Event” następuje przydzielenie zasobów dla sesji, resetuje się licznik ConnectRetry i jest inicjowane połączenie TCP z sąsiadem BGP. W stanie IDLE router nasłuchuje połączeń od routera sąsiedniego, który może próbować ustanowić sesję BGP. Gdy połączenie TCP zostanie ustanowione, wtedy BGP przechodzi do następnego stanu. W przypadku braku połączenia TCP, sesja pozostaje w stanie IDLE.
 
-### CONNECT
+### Connect
 W stanie CONNECT BGP czeka na zakończenie TCP three-way handshake. Kiedy TCP 3-way handshake zakończy się sukcesem, BGP przechodzi do stanu OpenSent. Gdy nie można zakończyć 3-way handshake, wtedy sesja przechodzi do stanu Active. Jeśli licznik ConnectRetry upłynie, sesja pozostanie w stanie CONNECT. Następnie licznik ConnectRetry jest resetowany i następuje kolejna próba zestawiania TCP 3-way handshake.
 
 ### Active
