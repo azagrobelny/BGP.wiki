@@ -8,6 +8,9 @@
 ### Kolejność wyboru trasy
 <img width="492" height="805" alt="obraz" src="https://github.com/user-attachments/assets/97eef241-77a4-47b4-9ce0-5535ff43f461" />
 
+### Tablica routingu a wybór trasy 
+<img width="814" height="513" alt="obraz" src="https://github.com/user-attachments/assets/c3ac7e72-75e1-4d1b-b8b2-93bc23f926e8" />
+
 
 
 ### WEIGHT
